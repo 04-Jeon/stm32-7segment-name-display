@@ -13,7 +13,8 @@ DigitalIn button(PC_13, PullUp);
 
 void show(char letter) {
     // CHANGE 1: Reset all seven segments before displaying a character.
-    // This prevents segments from the previous character remaining ON.
+    // This ensures that each character is displayed independently
+    // without being affected by the previous character's output.
     a = b = c = d = e = f = g = false;
 
     if (letter == 'S') {
@@ -61,7 +62,7 @@ int main() {
         show('N'); thread_sleep_for(1000);
         show('1'); thread_sleep_for(1000);
       
-      // CHANGE 2: Turn OFF all seven segments after displaying the sequence.
+      // Reset all seven segments after displaying the sequence.
         a = b = c = d = e = f = g = false;
     }
 
