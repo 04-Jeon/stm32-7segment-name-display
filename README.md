@@ -67,7 +67,7 @@ internal pull-up, so a press reads as `false`.
 
 ## Development Environment
 
--IDE: Keil Studio Cloud
--Programming language:C++
--Framework / Platform: Mbed OS
--Microcontroller: STM32 NUCLEO-G071RB
+- IDE: Keil Studio Cloud
+- Programming language:C++
+- Framework / Platform: Mbed OS
+- Microcontroller: STM32 NUCLEO-G071RB
