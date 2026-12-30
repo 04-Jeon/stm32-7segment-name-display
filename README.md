@@ -91,6 +91,6 @@ The following images show the characters displayed on the 7-segment display.
 ## Development Environment
 
 - IDE: Keil Studio Cloud
-- Programming language:C++
+- Programming language: C++
 - Framework / Platform: Mbed OS
 - Microcontroller: STM32 NUCLEO-G071RB
