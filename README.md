@@ -44,6 +44,20 @@ The following schematic illustrates the connections between the STM32 microcontr
 
 ![STM32 7-segment display circuit schematic](images/circuit-schematic.png)
 
+## Display Output
+
+The following images show the characters displayed on the 7-segment display.
+
+| Character | Display |
+|:---:|:---:|
+| S | ![S](images/display-S.jpg) |
+| E | ![E](images/display-E.jpg) |
+| U | ![U](images/display-U.jpg) |
+| N | ![N](images/display-N.jpg) |
+| G | ![G](images/display-G.jpg) |
+| J | ![J](images/display-J.jpg) |
+| O | ![O](images/display-O.jpg) |
+
 ## Repository contents
 
 - `main.cpp`: my original code, as submitted for the coursework.
