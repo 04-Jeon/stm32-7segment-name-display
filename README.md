@@ -50,13 +50,13 @@ The following images show the characters displayed on the 7-segment display.
 
 | Character | Display |
 |:---:|:---:|
-| S | ![S](images/display-S.jpg) |
-| E | ![E](images/display-E.jpg) |
-| U | ![U](images/display-U.jpg) |
-| N | ![N](images/display-N.jpg) |
-| G | ![G](images/display-G.jpg) |
-| J | ![J](images/display-J.jpg) |
-| O | ![O](images/display-O.jpg) |
+| S | ![S](images/S.jpeg) |
+| E | ![E](images/E.jpeg) |
+| U | ![U](images/U.jpeg) |
+| N | ![N](images/N.jpeg) |
+| G | ![G](images/G.jpeg) |
+| J | ![J](images/J.jpeg) |
+| O | ![O](images/O.jpeg) |
 
 ## Repository contents
 
