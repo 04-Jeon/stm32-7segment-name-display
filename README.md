@@ -38,6 +38,12 @@ Each segment pin goes through a resistor to the display. The display's common
 pins and the external button's other leg go to GND. Both buttons use the
 internal pull-up, so a press reads as `false`.
 
+## Circuit Schematic
+
+The following schematic illustrates the connections between the STM32 microcontroller, two push buttons, and the 7-segment display.
+
+![STM32 7-segment display circuit schematic](images/circuit-schematic.png)
+
 ## Repository contents
 
 - `main.cpp`: my original code, as submitted for the coursework.
