@@ -13,6 +13,10 @@ second, on a single 7-segment display driven by a NUCLEO-G071RB (Mbed OS, C++).
 Each letter stays on for 1 second. After the sequence finishes, all display segments are
 turned off and the MCU resets using `NVIC_SystemReset()`.
 
+## Demonstration Video
+The following video demonstrates the operation of the STM32 7-segment display.
+[Watch the STM32 7-Segment Display Demonstration](https://youtube.com/shorts/hlXeTxjFZRA)
+
 ## Hardware
 
 - ST NUCLEO-G071RB
@@ -39,7 +43,6 @@ pins and the external button's other leg go to GND. Both buttons use the
 internal pull-up, so a press reads as `false`.
 
 ## Circuit Schematic
-
 The following schematic illustrates the connections between the STM32 microcontroller, two push buttons, and the 7-segment display.
 
 ![STM32 7-segment display circuit schematic](images/circuit-schematic.png)
